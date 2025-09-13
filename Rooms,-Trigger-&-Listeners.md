@@ -4,7 +4,7 @@ Each trigger and listener must be linked to its own room; if there is no room, t
 ### Triggers
 Triggers either send a signal to Flags or perform their action.
 So, I think it's worth figuring out what each trigger does and what each of their attributes are.
-- Map trigger - a trigger that reacts to a player or entity in its area of effect; all triggers work on this principle. This trigger sends a signal to the flag attached to it.
+- Map trigger - a trigger that reacts to a player in its area of effect; all triggers work on this principle. This trigger sends a signal to the flag attached to it.
 - Enemy trigger - the same as the first trigger, except it reacts to hostile mobs.
 - Checkpoint trigger - I think this one is self-explanatory.
 - Map Abyss - reacts to the player, teleports them to the trigger location, and deals damage.
